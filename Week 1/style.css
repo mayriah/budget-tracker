@@ -1,0 +1,159 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fff7fb;
+    margin: 30px;
+}
+
+/* Main title */
+#main-title {
+    text-align: center;
+    color: white;
+    background: linear-gradient(180deg, #f542c2, #5b1a87);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* Description */
+.description {
+    text-align: center;
+    color: #7b2cbf;
+    font-size: 18px;
+    margin: 20px 0 30px;
+}
+
+/* Add Expense */
+.expense-section {
+    background: linear-gradient(180deg, #ff8ad8, #8a2be2);
+    color: white;
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 20px rgba(138, 43, 226, .25);
+}
+
+/* Expenses */
+#expenses {
+    background: linear-gradient(180deg, #ffd6f6, #c77dff);
+    padding: 25px;
+    border-radius: 20px;
+    color: #4b006e;
+    box-shadow: 0 8px 20px rgba(199, 125, 255, .2);
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: none;
+    border-radius: 12px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: 3px solid #ff66c4;
+}
+
+button {
+    background: linear-gradient(180deg, #ff66c4, #7b2cbf);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: transform .2s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+h2 {
+    margin-top: 0;
+}
+
+/* Styling for lists & list items dynamic tags */
+.expense-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
+}
+
+.expense-item {
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 12px;
+    padding: 12px 18px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease;
+}
+
+.expense-item:hover {
+    transform: translateY(-2px);
+}
+
+.category-tag {
+    font-size: 12px;
+    background: #c77dff;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 20px;
+    margin-left: 8px;
+    font-weight: bold;
+}
+
+.expense-val {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.amount-val {
+    font-weight: bold;
+    color: #4b006e;
+}
+
+/* Delete Button */
+.delete-btn {
+    background: #ff5e62;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 1;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.delete-btn:hover {
+    background: #e03e42;
+    transform: scale(1.1);
+}
+
+/* Total Summary container */
+.total-container {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 2px dashed rgba(75, 0, 110, 0.2);
+    text-align: right;
+    color: #4b006e;
+}
+
+.total-container h3 span {
+    font-size: 22px;
+    background: linear-gradient(180deg, #ff66c4, #7b2cbf);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+}

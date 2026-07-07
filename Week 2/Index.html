@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Budget Tracker">
+    <title>Personal Budget Tracker</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>💰 Personal Budget Tracker</h1>
+        <p>Track your expenses and manage your finances effectively.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Expenses</a></li>
+            <li><a href="#">Reports</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section class="expense-form">
+
+            <h2>Add a New Expense</h2>
+
+            <form>
+
+                <label for="expense">Expense Name</label>
+                <input type="text" id="expense" placeholder="Enter expense">
+
+                <label for="category">Category</label>
+
+                <select id="category">
+                    <option>Food</option>
+                    <option>Transport</option>
+                    <option>Entertainment</option>
+                    <option>Shopping</option>
+                    <option>Utilities</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="amount">Amount ($)</label>
+
+                <input type="number" id="amount" min="0" placeholder="0.00">
+
+                <label for="date">Date</label>
+
+                <input type="date" id="date">
+
+                <button type="submit">Add Expense</button>
+
+            </form>
+
+        </section>
+
+        <section class="media">
+
+            <h2>Budgeting Tips</h2>
+
+            <img src="images/budget.jpg" alt="Budget Planning">
+
+            <h3>Watch this budgeting guide</h3>
+
+            <video controls width="700">
+
+                <source src="videos/budget.mp4" type="video/mp4">
+
+                Your browser does not support video.
+
+            </video>
+
+        </section>
+
+        <section class="expenses">
+
+            <h2>Expense Records</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Expense</th>
+                        <th>Category</th>
+                        <th>Amount</th>
+                        <th>Date</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Groceries</td>
+                        <td>Food</td>
+                        <td>$80</td>
+                        <td>07/07/2026</td>
+                    </tr>
+
+                    <tr>
+                        <td>Netflix</td>
+                        <td>Entertainment</td>
+                        <td>$15</td>
+                        <td>05/07/2026</td>
+                    </tr>
+
+                    <tr>
+                        <td>Fuel</td>
+                        <td>Transport</td>
+                        <td>$40</td>
+                        <td>04/07/2026</td>
+                    </tr>
+
+                    <tr>
+                        <td>Electricity</td>
+                        <td>Utilities</td>
+                        <td>$55</td>
+                        <td>01/07/2026</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            © 2026 Personal Budget Tracker | PLP Academy Assignment
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
